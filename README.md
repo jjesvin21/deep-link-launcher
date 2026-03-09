@@ -31,10 +31,11 @@ The Deep Link Launcher sits quietly in your system tray and waits for you to sum
 
 ### Linux
 
-Linux packages (`.deb` or `.rpm`) are available.
-1. Download the `.deb` or `.rpm` file from [Releases](#).
-2. Install using your package manager: `sudo apt install ./deep-link-launcher_1.0.0_amd64.deb`
-3. Launch via your desktop environment's app menu.
+Linux portable packages (`.tar.gz` or `.zip`) are available.
+1. Download `deep-link-launcher-linux-portable.tar.gz` from the [Releases](#) tab.
+2. Extract the archive into your preferred directory (e.g., `~/tools/deep-link-launcher`).
+3. Run the launch script from your terminal: `./launch.sh`
+4. *Tip:* You can create a `.desktop` entry pointing to `launch.sh` to add the app to your system menu.
 
 ### Build from Source
 
