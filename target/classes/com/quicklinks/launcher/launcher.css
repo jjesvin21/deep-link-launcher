@@ -1,0 +1,103 @@
+/* ============================================================
+   launcher.css — Dark glass-morphism style for the launcher bar
+   JavaFX CSS dialect — use -fx- prefixes and ladder/derive for colors
+   ============================================================ */
+
+.launcher-root {
+    -fx-background-color: transparent;
+}
+
+.search-container {
+    -fx-background-color: #161620ee;
+    -fx-background-radius: 14;
+    -fx-border-color: #6464c860;
+    -fx-border-width: 1;
+    -fx-border-radius: 14;
+    -fx-effect: dropshadow(gaussian, #000000aa, 30, 0.4, 0, 8);
+}
+
+.search-bar {
+    -fx-padding: 14 16 8 16;
+}
+
+.search-icon {
+    -fx-font-size: 20px;
+    -fx-text-fill: #a78bfa;
+}
+
+.search-field {
+    -fx-background-color: transparent;
+    -fx-border-color: transparent;
+    -fx-text-fill: #f1f0ff;
+    -fx-prompt-text-fill: #b0aad066;
+    -fx-font-size: 17px;
+    -fx-font-family: "Segoe UI";
+    -fx-font-weight: 500;
+    -fx-focus-color: transparent;
+    -fx-faint-focus-color: transparent;
+}
+
+.clipboard-label {
+    -fx-text-fill: #a09bc8bb;
+    -fx-font-size: 11px;
+    -fx-padding: 0 16 8 52;
+    -fx-font-family: "Segoe UI";
+}
+
+.suggestions-list {
+    -fx-background-color: transparent;
+    -fx-border-color: #6464c833;
+    -fx-border-width: 1 0 0 0;
+    -fx-padding: 4 0 4 0;
+    -fx-max-height: 240;
+}
+
+.suggestions-list .list-cell {
+    -fx-background-color: transparent;
+    -fx-text-fill: #e2e0f5;
+    -fx-font-size: 13px;
+    -fx-font-family: "Segoe UI";
+    -fx-padding: 9 16 9 16;
+}
+
+.suggestions-list .list-cell:hover {
+    -fx-background-color: #7864ff30;
+    -fx-cursor: hand;
+}
+
+.suggestions-list .list-cell:selected {
+    -fx-background-color: #7864ff55;
+    -fx-text-fill: #ffffff;
+}
+
+.footer {
+    -fx-background-color: #0f0f16e6;
+    -fx-padding: 6 16 6 16;
+    -fx-background-radius: 0 0 14 14;
+}
+
+.hint-label {
+    -fx-text-fill: #8c87b488;
+    -fx-font-size: 10px;
+    -fx-font-family: "Segoe UI";
+}
+
+/* Settings gear button inside the search bar */
+.settings-btn {
+    -fx-background-color: transparent;
+    -fx-text-fill: #7864cc99;
+    -fx-font-size: 16px;
+    -fx-padding: 2 6 2 6;
+    -fx-background-radius: 8;
+    -fx-cursor: hand;
+    -fx-border-color: transparent;
+}
+
+.settings-btn:hover {
+    -fx-background-color: #7864ff25;
+    -fx-text-fill: #c4b5fd;
+}
+
+.settings-btn:pressed {
+    -fx-background-color: #7864ff40;
+}

@@ -1,0 +1,149 @@
+/* ============================================================
+   settings.css — Clean dark theme for the settings window
+   JavaFX CSS dialect — hex+alpha colors, -fx- prefixes only
+   ============================================================ */
+
+.settings-root {
+    -fx-background-color: #14141f;
+    -fx-font-family: "Segoe UI";
+}
+
+.settings-header {
+    -fx-background-color: #1a1a2e;
+    -fx-padding: 20 24 16 24;
+    -fx-border-color: #6464b433;
+    -fx-border-width: 0 0 1 0;
+}
+
+.settings-title {
+    -fx-font-size: 22px;
+    -fx-font-weight: bold;
+    -fx-text-fill: #c4b5fd;
+}
+
+.settings-subtitle {
+    -fx-font-size: 12px;
+    -fx-text-fill: #b4afdc99;
+    -fx-padding: 4 0 0 0;
+}
+
+/* TableView */
+.link-table {
+    -fx-background-color: #14141f;
+    -fx-border-color: transparent;
+    -fx-table-cell-border-color: #50508c26;
+}
+
+.link-table .column-header-background {
+    -fx-background-color: #1e1e30;
+}
+
+.link-table .column-header,
+.link-table .filler {
+    -fx-background-color: #1e1e30;
+    -fx-border-color: transparent;
+    -fx-size: 36;
+}
+
+.link-table .column-header .label {
+    -fx-text-fill: #a78bfa;
+    -fx-font-weight: 600;
+    -fx-font-size: 12px;
+}
+
+.link-table .table-row-cell {
+    -fx-background-color: #14141f;
+    -fx-border-color: #50508c1e;
+    -fx-border-width: 0 0 1 0;
+}
+
+.link-table .table-row-cell:odd {
+    -fx-background-color: #161624;
+}
+
+.link-table .table-row-cell:hover {
+    -fx-background-color: #6450dc1e;
+}
+
+.link-table .table-row-cell:selected {
+    -fx-background-color: #6450dc47;
+}
+
+.link-table .table-cell {
+    -fx-text-fill: #e2e0f5;
+    -fx-font-size: 13px;
+    -fx-padding: 8 12 8 12;
+}
+
+.table-placeholder {
+    -fx-text-fill: #b4afdc80;
+    -fx-font-size: 13px;
+}
+
+/* Toolbar */
+.settings-toolbar {
+    -fx-background-color: #1a1a2e;
+    -fx-padding: 12 16 12 16;
+    -fx-border-color: #6464b433;
+    -fx-border-width: 1 0 0 0;
+}
+
+.status-label {
+    -fx-text-fill: #a09bc8bb;
+    -fx-font-size: 11px;
+}
+
+/* Buttons */
+.btn-primary {
+    -fx-background-color: #7c3aed;
+    -fx-text-fill: white;
+    -fx-font-weight: 600;
+    -fx-font-size: 12px;
+    -fx-padding: 8 16 8 16;
+    -fx-background-radius: 8;
+    -fx-cursor: hand;
+}
+
+.btn-primary:hover {
+    -fx-background-color: #6d28d9;
+}
+
+.btn-secondary {
+    -fx-background-color: #2d2d48;
+    -fx-text-fill: #c4b5fd;
+    -fx-font-size: 12px;
+    -fx-padding: 8 16 8 16;
+    -fx-background-radius: 8;
+    -fx-cursor: hand;
+}
+
+.btn-secondary:hover {
+    -fx-background-color: #3d3d60;
+}
+
+.btn-danger {
+    -fx-background-color: #3d1515;
+    -fx-text-fill: #f87171;
+    -fx-font-size: 12px;
+    -fx-padding: 8 16 8 16;
+    -fx-background-radius: 8;
+    -fx-cursor: hand;
+}
+
+.btn-danger:hover {
+    -fx-background-color: #5a1e1e;
+}
+
+.btn-save {
+    -fx-background-color: #065f46;
+    -fx-text-fill: #6ee7b7;
+    -fx-font-weight: 600;
+    -fx-font-size: 12px;
+    -fx-padding: 8 20 8 20;
+    -fx-background-radius: 8;
+    -fx-cursor: hand;
+}
+
+.btn-save:hover {
+    -fx-background-color: #047857;
+}

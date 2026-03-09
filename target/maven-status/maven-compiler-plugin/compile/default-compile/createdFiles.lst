@@ -1,0 +1,8 @@
+com\quicklinks\launcher\ui\SettingsController.class
+com\quicklinks\launcher\model\LinkEntry.class
+com\quicklinks\launcher\Main.class
+com\quicklinks\launcher\service\ConfigService$1.class
+com\quicklinks\launcher\service\URLService.class
+com\quicklinks\launcher\ui\LauncherController.class
+com\quicklinks\launcher\service\ConfigService.class
+com\quicklinks\launcher\hotkey\HotKeyListener.class

@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?import java.net.URL?>
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+<?import javafx.scene.text.*?>
+<BorderPane xmlns="http://javafx.com/javafx/21"
+            xmlns:fx="http://javafx.com/fxml/1"
+            fx:controller="com.quicklinks.launcher.ui.SettingsController"
+            styleClass="settings-root"
+            prefWidth="780" prefHeight="520">
+
+    <stylesheets>
+        <URL value="@settings.css"/>
+    </stylesheets>
+
+    <top>
+        <VBox styleClass="settings-header">
+            <Label text="⚡ Deep Link Launcher" styleClass="settings-title"/>
+            <Label text="Manage your URL templates. Use {value} as the clipboard placeholder."
+                   styleClass="settings-subtitle"/>
+        </VBox>
+    </top>
+
+    <center>
+        <TableView fx:id="linksTable" styleClass="link-table" editable="true">
+            <columns>
+                <TableColumn fx:id="aliasColumn" text="Alias" prefWidth="100"/>
+                <TableColumn fx:id="nameColumn"  text="Name"  prefWidth="180"/>
+                <TableColumn fx:id="urlColumn"   text="URL Template" prefWidth="460"/>
+            </columns>
+            <placeholder>
+                <Label text="No links configured yet. Click Add to create your first link." styleClass="table-placeholder"/>
+            </placeholder>
+        </TableView>
+    </center>
+
+    <bottom>
+        <HBox styleClass="settings-toolbar" spacing="10" alignment="CENTER_LEFT">
+            <Button text="＋ Add"    onAction="#onAdd"    styleClass="btn-primary"/>
+            <Button text="✎ Edit"   onAction="#onEdit"   styleClass="btn-secondary"/>
+            <Button text="✕ Delete" onAction="#onDelete" styleClass="btn-danger"/>
+            <Region HBox.hgrow="ALWAYS"/>
+            <Label fx:id="statusLabel" text="Ready." styleClass="status-label"/>
+            <Button text="💾 Save"  onAction="#onSave"   styleClass="btn-save"/>
+        </HBox>
+    </bottom>
+</BorderPane>

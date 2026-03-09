@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?import java.net.URL?>
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+<VBox xmlns="http://javafx.com/javafx/21"
+      xmlns:fx="http://javafx.com/fxml/1"
+      fx:controller="com.quicklinks.launcher.ui.LauncherController"
+      styleClass="launcher-root"
+      spacing="0">
+
+    <stylesheets>
+        <URL value="@launcher.css"/>
+    </stylesheets>
+
+    <VBox styleClass="search-container" spacing="0">
+        <HBox styleClass="search-bar" alignment="CENTER_LEFT" spacing="10">
+            <Label text="⚡" styleClass="search-icon"/>
+            <TextField fx:id="searchField"
+                       promptText="Type an alias to launch…"
+                       styleClass="search-field"
+                       HBox.hgrow="ALWAYS"/>
+            <Button fx:id="settingsBtn"
+                    text="⚙"
+                    onAction="#onOpenSettings"
+                    styleClass="settings-btn"
+                    focusTraversable="false"/>
+        </HBox>
+
+        <Label fx:id="clipboardLabel"
+               text="📋 (empty clipboard)"
+               styleClass="clipboard-label"/>
+
+        <ListView fx:id="suggestionsView"
+                  styleClass="suggestions-list"/>
+    </VBox>
+
+    <HBox styleClass="footer" alignment="CENTER_LEFT" spacing="0">
+        <Label text="Enter ↵ launch  •  Esc close  •  Alt+Shift+S settings" styleClass="hint-label"/>
+    </HBox>
+</VBox>
